@@ -12,7 +12,6 @@
 4. Ammar Muhammed
 5. Abbas Kadu
 
-**Development Team:** B
 
 ## 1. Introduction
 
@@ -43,5 +42,5 @@ The lab activities improved our understanding of software engineering concepts a
 ---
 
 **Submitted by: Group 4**  
-**Development Team: B**  
+ 
 **Section: A**
